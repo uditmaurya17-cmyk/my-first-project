@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Webpage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <center>
+        <h1 >Welcome to My First Webpage</h1>
+        <p>This is a Simple Webpage (HTML).This is simple Headings, paragraph, image and link — basic structure.</p>
+        <p>Create a Interactive, beautiful, and interesting website. </P>
+        <P>Using HTML5, CSS3, JavaScript</p>
+        <p>Learn more about web development at
+          <a href="https://developer.mozilla.org/">MDN Web Docs</a>.
+        </p>
+
+      </center>
+    </header>
+
+    <!-- ---------- BASICS CARD ---------- -->
+    <section id="basics" class="card">
+      <div class="grid">
+        <div>
+          <h2>1. A Simple Webpage (HTML)</h2>
+          <p> <b>This is a paragraph element.</b></p>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Itaque tenetur amet odio at. Non, libero est
+            quos excepturi saepe in inventore, odit nobis esse et eaque exercitationem necessitatibus fugiat optio.
+          </p>
+          <p><b>Below is given some defrent images.</b></p>
+          <center>
+            <img class="example-image" src="about-1.jpg" alt="example">
+            <img class="example-image" src="about-2.jpg" alt="example">
+            <img class="example-image" src="about-3.jpg" alt="example">
+          </center>
+          <div class="pera">
+          <p><b> Some <strong>links</strong>, for more information of Web Development.</b></p>
+          <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"
+              rel="noopener" class="muted">Learn more at HTML</a></p>
+          <p><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"
+              rel="noopener" class="muted">Learn more at CSS</a></p>
+          <p><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"
+              rel="noopener" class="muted">Learn more at JavaScript</a></p>
+          <p><a href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener" class="muted">Learn more at MDN</a></p>
+          </div>
+
+          <hr/>
+
+          <h3>2. Style the Page (CSS)</h3>
+          <p class="muted">We already apply styling with the CSS in the &lt;head&gt; — colors, spacing, responsive layout.</p>
+          <h3>3. Basic JS Interactivity</h3>
+          <p>Create a button that triggers an alert (below):</p>
+          <div class="flex">
+            <button class="btn small" id="alertBtn">Click me — alert</button>
+            <button class="btn small" id="changeBtn">Change heading text</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <small>Mini roadmap demo — build and expand these examples to practice.</small>
+    </footer>
+  </div>
+
+  <script>
+    // ---------- Basic interactivity ----------
+    document.getElementById('alertBtn').addEventListener('click', function () {
+      alert('Hello! This is a basic JavaScript alert. 🎉');
+    });
+
+    document.getElementById('changeBtn').addEventListener('click', function () {
+      const h2 = document.querySelector('h2');
+      h2.textContent = 'Nice — you used JS to change this!';
+    });
+
+
+  </script>
+</body>
+
+</html>
